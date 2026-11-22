@@ -24,7 +24,7 @@ draft: false
 </div>
 <div class="hero-content">
 <div class="hero-greeting">Hi, I'm Fai!</div>
-<p>I am an Ph.D. student in Information Science at Cornell University, advised by <a href="https://sfussell.hci.cornell.edu/">Professor Sue Fussell</a> and <a href="https://www.adityavashistha.com/">Professor Aditya Vashistha</a>.</p> 
+<p>I am an Ph.D. student in Information Science at Cornell University, advised by <a href="https://bowers.cornell.edu/people/susan-fussell">Professor Sue Fussell</a> and <a href="https://www.adityavashistha.com/">Professor Aditya Vashistha</a>.</p> 
 
 <p>My research focuses on understanding how LLMs can be used to evaluate and enhance human-AI and human-human communication across cultures, particularly in contexts involving emotional well-being. I use methods in HCI to design digital experiments, NLP to analyze textual communication, and computational social science to simulate human-AI interactions.</p>
 
