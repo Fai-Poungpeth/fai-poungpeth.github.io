@@ -143,10 +143,10 @@
       lat: 44.3386,
       lng: -68.2733,
       images: [
-        '/images/travel/acadia-1.png',
-        '/images/travel/acadia-2.png',
-        '/images/travel/acadia-3.png',
-        '/images/travel/acadia-4.png'
+        '/images/travel/acadia-1.jpg',
+        '/images/travel/acadia-2.jpg',
+        '/images/travel/acadia-3.jpg',
+        '/images/travel/acadia-4.jpg'
       ]
     },
     {
