@@ -866,10 +866,10 @@ h1, h2, h3 { color: var(--primary-color); font-weight: 700; }
 
 .gallery-ph-icon { font-size: 1.6rem; }
 
-.popup-place-desc {
+.popup-place-caption {
   font-size: 0.78rem;
   color: var(--light-text);
-  margin: 0;
+  margin: 8px 0 0;
 }
 
 /* Leaflet divIcon reset */

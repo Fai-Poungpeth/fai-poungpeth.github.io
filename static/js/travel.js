@@ -59,7 +59,6 @@
       name: 'New York City',
       lat: 40.7128,
       lng: -74.0060,
-      description: 'December 2022',
       images: [
         '/images/travel/nyc-1.jpg',
         '/images/travel/nyc-2.jpg',
@@ -71,7 +70,7 @@
       name: 'Chiang Mai',
       lat: 18.7883,
       lng: 98.9853,
-      description: 'Home!!',
+      caption: 'Home!!',
       images: [
         '/images/travel/cnx-1.jpg',
         '/images/travel/cnx-2.jpg',
@@ -85,7 +84,6 @@
       name: 'Evanston (and a bit of Chicago)',
       lat: 42.0568,
       lng: -87.6872,
-      description: 'September 2022 - June 2026',
       images: [
         '/images/travel/evanston-1.jpg',
         '/images/travel/evanston-2.jpg',
@@ -100,7 +98,6 @@
       name: 'Florida',
       lat: 27.9944,
       lng: -81.7602,
-      description: 'December 2023',
       images: [
         '/images/travel/florida-1.jpg',
         '/images/travel/florida-2.jpg',
@@ -114,7 +111,6 @@
       name: 'Taipei',
       lat: 25.0330,
       lng: 121.5654,
-      description: 'June 2024',
       images: [
         '/images/travel/taipei-1.jpg',
         '/images/travel/taipei-2.jpg',
@@ -126,7 +122,6 @@
       name: 'Rocky Mountain National Park',
       lat: 40.3772,
       lng: -105.5217,
-      description: 'March 2025',
       images: [
         '/images/travel/colorado-1.jpg',
         '/images/travel/colorado-2.jpg'
@@ -136,7 +131,6 @@
       name: 'Glacier National Park',
       lat: 48.68998,
       lng: -113.687819,
-      description: 'May 2026',
       images: [
         '/images/travel/glacier-1.jpg',
         '/images/travel/glacier-2.jpg',
@@ -145,10 +139,20 @@
       ]
     },
     {
+      name: 'Acadia National Park',
+      lat: 44.3386,
+      lng: -68.2733,
+      images: [
+        '/images/travel/acadia-1.png',
+        '/images/travel/acadia-2.png',
+        '/images/travel/acadia-3.png',
+        '/images/travel/acadia-4.png'
+      ]
+    },
+    {
       name: 'Mammoth Cave National Park',
       lat: 37.1975805,
       lng: -86.1308948,
-      description: 'November 2025',
       images: [
         '/images/travel/mammoth-1.jpg',
         '/images/travel/mammoth-2.jpg'
@@ -158,7 +162,6 @@
       name: 'Great Smoky Mountains',
       lat: 35.6532,
       lng: -83.5070,
-      description: 'November 2025',
       images: [
         '/images/travel/smoky-1.jpg',
         '/images/travel/smoky-2.jpg'
@@ -168,7 +171,6 @@
       name: 'Seattle',
       lat: 47.6061,
       lng: -122.3328,
-      description: 'June - August 2025',
       images: [
         '/images/travel/seattle-1.jpg',
         '/images/travel/seattle-2.jpg',
@@ -179,7 +181,6 @@
       name: 'Singapore',
       lat: 1.3521,
       lng: 103.8198,
-      description: 'October 2020 - May 2022',
       images: [
         '/images/travel/singapore-1.jpg',
         '/images/travel/singapore-2.jpg'
@@ -189,11 +190,19 @@
       name: 'Koh Samui',
       lat: 9.5120,
       lng: 100.0136,
-      description: 'May 2022',
       images: [
         '/images/travel/samui-1.jpg',
         '/images/travel/samui-2.jpg',
         '/images/travel/samui-3.jpg'
+      ]
+    },
+    {
+      name: 'Seoul',
+      lat: 37.5665,
+      lng: 126.9780,
+      images: [
+        '/images/travel/seoul-1.jpg',
+        '/images/travel/seoul-2.png'
       ]
     }
   ];
@@ -298,7 +307,10 @@
       html += '<div class="gallery-placeholder"><span class="gallery-ph-icon">&#128247;</span><span>Photos coming soon</span></div>';
     }
 
-    html += '<p class="popup-place-desc">' + place.description + '</p>';
+    if (place.caption) {
+      html += '<p class="popup-place-caption">' + place.caption + '</p>';
+    }
+
     html += '</div>';
     return html;
   }
