@@ -150,6 +150,18 @@
       ]
     },
     {
+      name: 'Ithaca',
+      lat: 42.4440,
+      lng: -76.5019,
+      images: [
+        '/images/travel/ithaca-1.jpg',
+        '/images/travel/ithaca-2.jpg',
+        '/images/travel/ithaca-3.jpg',
+        '/images/travel/ithaca-4.jpg',
+        '/images/travel/ithaca-5.jpg'
+      ]
+    },
+    {
       name: 'Mammoth Cave National Park',
       lat: 37.1975805,
       lng: -86.1308948,
